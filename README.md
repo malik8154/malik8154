@@ -1,5 +1,4 @@
-
-# Shahmeer Rashid
+# Malik Muhammad Shahmeer Rashid
 ### AI/ML Engineer | Applied Machine Learning • Deep Learning • NLP • Data Science
 
 I work at the intersection of **machine learning, data science, and software engineering**, addressing technical challenges involving model performance, data quality, intelligent information retrieval, and production reliability.
@@ -80,9 +79,10 @@ A financial management platform addressing budgeting, savings optimization, inve
 
 **Technologies:** Python, FastAPI, Flask, PostgreSQL, React, Docker, Spring Boot.
 
-*The project is not publicly hosted on GitHub due to university policy.*
+*The source code is not publicly hosted on GitHub due to university policy.*
 
-[View Project Details on LinkedIn](https://www.linkedin.com/in/malik-muhammad-shahmeer-rashid/details/projects/)
+- [View Project Documentation (Google Drive)](https://drive.google.com/file/d/1nR9Z9dO6542wvmsPnJewTYEIE3xTidTr/view?usp=drive_link)
+- [View Project Details on LinkedIn](https://www.linkedin.com/in/malik-muhammad-shahmeer-rashid/details/projects/)
 
 ---
 
@@ -117,7 +117,7 @@ An AI-powered question-answering application for interview preparation, using se
 
 **Technologies:** Python, FAISS, Transformers, NLP, Streamlit.
 
-[View GitHub Repository](https://github.com/malik8154/ML-Interview-QA-Bot)
+- [View GitHub Repository](https://github.com/malik8154/ML-Interview-QA-Bot)
 
 ---
 
